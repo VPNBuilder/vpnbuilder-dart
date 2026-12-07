@@ -2,7 +2,7 @@ name: vpnbuilder
 description: >-
   Client for the VPNBuilder App API: sign-in, servers, per-device OpenVPN and
   WireGuard profiles, TV sign-in and support. Pure Dart; works in Flutter.
-version: 0.1.0
+version: 0.2.0
 homepage: https://docs.vpnbuilder.org
 repository: https://github.com/VPNBuilder/vpnbuilder-dart
 issue_tracker: https://github.com/VPNBuilder/vpnbuilder-dart/issues

@@ -11,7 +11,7 @@ void main() {
     final config = VPNBuilderConfig(
         baseUrl: 'https://x', appKey: 'pk', tokenStore: InMemoryTokenStore());
     expect(config.platform, DevicePlatform.current);
-    expect(config.userAgent, startsWith('vpnbuilder-dart/0.1.0'));
+    expect(config.userAgent, startsWith('vpnbuilder-dart/0.2.0'));
   });
 
   test('sdkVersion matches pubspec.yaml', () {

@@ -63,7 +63,7 @@ token store: it identifies this install and keys its VPN credential.
 | `platform` | Detected with `dart:io` (`DevicePlatform.android`, `.ios`, `.macos`, `.windows`, `.linux`); **required on the web** |
 | `appVersion` | None (no `X-App-Version` header) |
 | `httpClient` | An `http.Client()` the SDK owns |
-| `userAgent` | `vpnbuilder-dart/0.1.0 (android)`; not sent on the web, where browsers forbid it |
+| `userAgent` | `vpnbuilder-dart/0.2.0 (android)`; not sent on the web, where browsers forbid it |
 | `timeout` | 30 seconds (uploads and downloads get 180 seconds) |
 
 ### Startup
