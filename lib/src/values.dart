@@ -11,10 +11,10 @@ import 'platform/environment.dart' as environment;
 /// `Platform` as in the Swift and Kotlin SDKs) so it does not clash with
 /// `dart:io`'s `Platform`.
 extension type const DevicePlatform(String value) {
-  /// iOS, iPadOS and tvOS apps.
+  /// iOS and iPadOS apps.
   static const ios = DevicePlatform('ios');
 
-  /// Android phones, tablets and TVs.
+  /// Android phones and tablets.
   static const android = DevicePlatform('android');
 
   /// macOS apps.
@@ -25,6 +25,13 @@ extension type const DevicePlatform(String value) {
 
   /// Linux apps.
   static const linux = DevicePlatform('linux');
+
+  /// Apple TV. `getAppConfig` returns the brand's iOS versions for it.
+  static const tvos = DevicePlatform('tvos');
+
+  /// Android TV, Google TV and Fire TV: pass it in `VPNBuilderConfig` in a TV
+  /// app. `getAppConfig` returns the brand's Android versions for it.
+  static const androidtv = DevicePlatform('androidtv');
 
   /// The platform this code runs on, from `dart:io`; `null` on the web and
   /// on operating systems the API does not know (pass one explicitly then).
